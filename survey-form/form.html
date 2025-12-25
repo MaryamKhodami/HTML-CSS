@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظرسنجی مسابقه </title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+    <header>
+        <h1>فرم نظرسنجی مسابقه برنامه‌نویسی</h1>
+        <p>لطفاً با پاسخ به سوالات زیر، ما را در بهبود کیفیت مسابقات آینده همراهی کنید.</p>
+    </header>
+
+    <form>
+
+        <fieldset>
+            <legend>اطلاعات شرکت‌کننده</legend>
+            <label for="fullname"> نام و نام خانوادگی <span class="required">* </span>
+            <input type="text" id="fullname"  name="fullname" required > </label>
+            <label for="age"> سن <span class="required">* </span>
+            <input type="number" id="age" name="age" min="10" max="60"></label>
+            <label for="email">ایمیل
+            <input type="email" id="email" name="email" placeholder="example@email.com"></label>
+            <label for="mobile">شماره تماس <span class="required">*</span>
+            <input type="tel" id="mobile" name="phone"></label>
+        </fieldset>
+        <fieldset>
+            <legend>مهارت شخص</legend>   
+            <label for="level">سطح مهارت برنامه‌نویسی</label>
+            <select id="level" name="level" required>
+                <option value="">انتخاب کنید</option>
+                <option>مبتدی</option>
+                <option>متوسط</option>
+                <option>پیشرفته</option>
+            </select>
+        </fieldset>
+        <fieldset>
+            <legend>ارزیابی مسابقه</legend>
+            <label for="q1">کیفیت و وضوح سوالات</label>
+            <select id="q1" name="q1"  required>
+                <option value="">مشخص کنید</option>
+                <option>1 - خیلی ضعیف</option>
+                <option>2 - ضعیف</option>
+                <option>3 - متوسط</option>
+                <option>4 - خوب</option>
+                <option>5 - عالی</option>
+            </select>
+         
+            <label for="q2">درجه ی سختی مسابقه</label>
+            <select id="q2" name="q2" required>
+                <option value="">مشخص کنید</option>
+                <option>1 - خیلی آسان</option>
+                <option>2 - آسان</option>
+                <option>3 - متوسط</option>
+                <option>4 - سخت</option>
+                <option>5 - خیلی سخت</option>
+            </select>
+        
+
+            <label for="q3">زمان مسابقه</label>
+            <select id="q3" name="q3" required>
+                <option value="">مشخص کنید</option>
+                <option>1 - کم بود</option>
+                <option>2 - کافی بود</option>
+                <option>3 - زیاد بود</option>
+            </select>
+
+            <label for="q4">سیستم داوری و امتیازدهی</label>
+            <select id="q4" name="q4" required>
+                <option value="">مشخص کنید</option>
+                <option>1 - خیلی ضعیف</option>
+                <option>2 - ضعیف</option>
+                <option>3 - متوسط</option>
+                <option>4 - خوب</option>
+                <option>5 - عالی</option>
+            </select>
+
+            <label for="q5">زیرساخت فنی مسابقه</label>
+            <select id="q5" name="q5" required>
+                <option value="">مشخص کنید</option>
+                <option>1 - خیلی ضعیف</option>
+                <option>2 - ضعیف</option>
+                <option>3 - متوسط</option>
+                <option>4 - خوب</option>
+                <option>5 - عالی</option>
+            </select>
+
+            <label for="q7">پشتیبانی و پاسخگویی تیم برگزارکننده</label>
+            <select id="q7" name="q7" required>
+                <option value="">مشخص کنید</option>
+                <option>1 - خیلی ضعیف</option>
+                <option>2 - ضعیف</option>
+                <option>3 - متوسط</option>
+                <option>4 - خوب</option>
+                <option>5 - عالی</option>
+            </select>
+            
+            <label for="q8">تجربه کلی شما از شرکت در مسابقه</label>
+            <select id="q8" name="q8" required>
+                <option value="">مشخص کنید</option>
+                <option>1 - خیلی بد</option>
+                <option>2 - بد</option>
+                <option>3 - متوسط</option>
+                <option>4 - خوب</option>
+                <option>5 - عالی</option>
+            </select>
+        </fieldset>
+        <fieldset>
+            <legend>نظرات و پیشنهادات</legend>
+
+            <label for="feedback">نظرات، انتقادات یا پیشنهادات شما</label>
+            <textarea id="feedback" rows="5" placeholder="نظر خود را بنویسید..."></textarea>
+        </fieldset>
+
+        <button type="submit">ارسال نظرسنجی</button>
+
+    </form>
+
+</main>
+
+</body>
+</html>
